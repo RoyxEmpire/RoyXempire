@@ -61,7 +61,7 @@ rex@empire:~$ cat learning.txt
 
 ---
 
-## `03 / TECH STACK`
+## `03 / TECHNOLOGIES I AM LEARNING`
 
 <div align="center">
 
@@ -103,6 +103,8 @@ rex@empire:~$ cat learning.txt
 
 ## `05 / PROJECT ARCHIVE`
 
+Selected academic and personal projects; not all are published.
+
 | Project | Domain |
 |:---|:---|
 | PCQ Migration Toolkit | Post-Quantum Cryptography |
@@ -110,6 +112,8 @@ rex@empire:~$ cat learning.txt
 | Fedora Security System | Linux Security |
 | AI Phishing Detection | AI & Cybersecurity |
 | Deepfake Detection | Artificial Intelligence |
+
+[Explore my public repositories](https://github.com/RoyxEmpire?tab=repositories)
 
 ---
 
@@ -143,7 +147,8 @@ rex@empire:~$ cat learning.txt
 
 <div align="center">
 
-<img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&ext=heatmap"/>
+<p>LeetCode progress card — coming soon.</p>
+<!-- Add the LeetCode card once the username is confirmed. -->
 
 </div>
 

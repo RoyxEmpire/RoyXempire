@@ -147,8 +147,7 @@ Selected academic and personal projects; not all are published.
 
 <div align="center">
 
-<p>LeetCode progress card — coming soon.</p>
-<!-- Add the LeetCode card once the username is confirmed. -->
+<a href="https://leetcode.com/u/RoyXempire/"><img alt="LeetCode statistics" src="https://leetcard.jacoblin.cool/RoyXempire?theme=dark&ext=heatmap"/></a>
 
 </div>
 
